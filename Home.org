@@ -5,3 +5,8 @@
 *** OSX:
 + [[https://emacsformacosx.com/]]
 + [[https://github.com/railwaycat/homebrew-emacsmacport]]
+** If you have existing emacs configuration and you want to setup `pure` emacs, run-this:
+#+BEGIN_SRC sh
+  mkdir ~/any-directory
+  HOME=/absolute/path/to/any-directory emacs
+#+END_SRC
